@@ -63,3 +63,4 @@
 - 2026-11-22T05:40:19Z | ghcr.io/hustjiangtao/ss-proxy:latest ghcr.io/hustjiangtao/ss-proxy:20261122 | commit a1750547fe6954599ae4b21708a61557eb02f5fc | by hustjiangtao | run 
 - 2026-11-29T06:11:53Z | ghcr.io/hustjiangtao/ss-proxy:latest ghcr.io/hustjiangtao/ss-proxy:20261129 | commit 71fcbcbca0d8f0e5b1c770c44e678340b91dc55d | by hustjiangtao | run 
 - 2026-12-06T06:23:47Z | ghcr.io/hustjiangtao/ss-proxy:latest ghcr.io/hustjiangtao/ss-proxy:20261206 | commit a27287260acd67409da5a62e271b5e31afb3b4b5 | by hustjiangtao | run 
+- 2026-12-13T12:11:38Z | ghcr.io/hustjiangtao/ss-proxy:latest ghcr.io/hustjiangtao/ss-proxy:20261213 | commit 37231f4cb7d6e6f3982abc89e0fbdf2f2fb827da | by hustjiangtao | run 
